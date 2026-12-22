@@ -24,11 +24,11 @@ namespace UnicornOverlord
 		public ICommand ChangeItemCountMaxCommand { get; set; }
 		public ICommand ChangeCharacterBondMaxCommand { get; set; }
 
-		public Basic Basic { get; set; } = new Basic();
-		public ObservableCollection<Character> Characters { get; set; } = new ObservableCollection<Character>();
-		public ObservableCollection<Item> Items { get; set; } = new ObservableCollection<Item>();
-		public ObservableCollection<Item> Equipments { get; set; } = new ObservableCollection<Item>();
-		public ObservableCollection<Unit> Units { get; set; } = new ObservableCollection<Unit>();
+		public Basic Basic { get; set; } = new();
+		public ObservableCollection<Character> Characters { get; set; } = new();
+		public ObservableCollection<Item> Items { get; set; } = new();
+		public ObservableCollection<Item> Equipments { get; set; } = new();
+		public ObservableCollection<Unit> Units { get; set; } = new();
 
 		public ViewModel()
 		{
