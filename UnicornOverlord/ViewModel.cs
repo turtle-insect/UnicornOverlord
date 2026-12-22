@@ -10,25 +10,25 @@ namespace UnicornOverlord
 		public event PropertyChangedEventHandler? PropertyChanged;
 
 		private readonly Info Info = Info.Instance();
-		public ICommand OpenFileCommand { get; set; }
-		public ICommand SaveFileCommand { get; set; }
-		public ICommand SaveAsFileCommand { get; set; }
-		public ICommand ChoiceItemCommand { get; set; }
-		public ICommand ChoiceEquipmentCommand { get; set; }
-		public ICommand ChoiceClassCommand { get; set; }
-		public ICommand AppendItemCommand { get; set; }
-		public ICommand AppendEquipmentCommand { get; set; }
-		public ICommand ExportCharacterCommand { get; set; }
-		public ICommand ImportCharacterCommand { get; set; }
-		public ICommand InsertCharacterCommand { get; set; }
-		public ICommand ChangeItemCountMaxCommand { get; set; }
-		public ICommand ChangeCharacterBondMaxCommand { get; set; }
+		public ICommand OpenFileCommand { get; init; }
+		public ICommand SaveFileCommand { get; init; }
+		public ICommand SaveAsFileCommand { get; init; }
+		public ICommand ChoiceItemCommand { get; init; }
+		public ICommand ChoiceEquipmentCommand { get; init; }
+		public ICommand ChoiceClassCommand { get; init; }
+		public ICommand AppendItemCommand { get; init; }
+		public ICommand AppendEquipmentCommand { get; init; }
+		public ICommand ExportCharacterCommand { get; init; }
+		public ICommand ImportCharacterCommand { get; init; }
+		public ICommand InsertCharacterCommand { get; init; }
+		public ICommand ChangeItemCountMaxCommand { get; init; }
+		public ICommand ChangeCharacterBondMaxCommand { get; init; }
 
-		public Basic Basic { get; set; } = new();
-		public ObservableCollection<Character> Characters { get; set; } = new();
-		public ObservableCollection<Item> Items { get; set; } = new();
-		public ObservableCollection<Item> Equipments { get; set; } = new();
-		public ObservableCollection<Unit> Units { get; set; } = new();
+		public Basic Basic { get; init; } = new();
+		public ObservableCollection<Character> Characters { get; init; } = new();
+		public ObservableCollection<Item> Items { get; init; } = new();
+		public ObservableCollection<Item> Equipments { get; init; } = new();
+		public ObservableCollection<Unit> Units { get; init; } = new();
 
 		public ViewModel()
 		{
