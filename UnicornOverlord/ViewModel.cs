@@ -5,10 +5,8 @@ using System.Windows.Input;
 
 namespace UnicornOverlord
 {
-	internal class ViewModel : INotifyPropertyChanged
+	internal class ViewModel
 	{
-		public event PropertyChangedEventHandler? PropertyChanged;
-
 		private readonly Info Info = Info.Instance();
 		public ICommand OpenFileCommand { get; init; }
 		public ICommand SaveFileCommand { get; init; }
@@ -49,6 +47,8 @@ namespace UnicornOverlord
 
 		private void Initialize()
 		{
+			Basic.Refresh();
+
 			Characters.Clear();
 			Items.Clear();
 			Equipments.Clear();
@@ -107,8 +107,6 @@ namespace UnicornOverlord
 				var unit = new Unit(0x10D89A + i * 1720);
 				Units.Add(unit);
 			}
-
-			PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(nameof(Basic)));
 		}
 
 		private void OpenFile(object? parameter)
